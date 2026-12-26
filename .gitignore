@@ -2,11 +2,6 @@ node_modules/
 **/node_modules/
 dist/
 coverage/
-.env
-.env.staging
-.env.production
-.env.local
-.vscode/
 *.log
 
 # Pre-migration database backups
@@ -21,3 +16,4 @@ gitleaks-report.sarif
 .kiro/specs/avatar-component/tasks.md
 
 .kiro/
+config.bat
